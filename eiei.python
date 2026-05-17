@@ -1,0 +1,22 @@
+from datetime import datetime
+
+people = []
+
+while True:
+    entry = input()
+    if entry.lower() == 'q':
+        break
+    
+    name, birthdate = entry.rsplit(" ", 1)
+    day, month, year = map(int, birthdate.split("/"))
+    bd = datetime(year, month, day)
+    people.append((name, bd))
+
+if people:
+    oldest = min(people, key=lambda x: x[1])
+    youngest = max(people, key=lambda x: x[1])
+    
+    print("Youngest: " + youngest[0])
+    print("Oldest: " + oldest[0])
+else:
+    print("No data")

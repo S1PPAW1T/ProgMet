@@ -1,0 +1,30 @@
+1. Kick start 
+2. Data type
+
+-primitive data types --> 8 types
+-class data types (non-primitive)
+
+
+source code --> (1) compile -->          --> (2) run
+
+file.class                        file.o (mac)
+				  file.o (windows)
+				  file.o (Linux)
+
+file.java  -->  javac  --> file.class --> java --> run 
+			(bytecode;java)
+
+
+JDK have javac + java
+JRE have java 
+
+1.Tutorial1 : Print (done)
+2.Tutorial2 : Data type (done)
+3.Tutorial3 : Math function + Scanner 
+4.Tutorial4 : Compound operation ( +=, -=, *=, /=, ++, --) 
+	      Type conversion
+5.Tutorial5 : if-else, switch-case
+6.Tutorial6 : loop
+7.Tutorial7 : method
+
+
